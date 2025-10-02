@@ -28,7 +28,7 @@ class MapBoxUploader:
         Raises:
             Exception: If the upload fails, error details will be printed.
         """
-        tileset_name = self.mapbox_config['Map_Box']['TilesetNames'][f'{tileset_name}']
+        # tileset_name = self.mapbox_config['Map_Box']['TilesetNames'][f'{tileset_name}']
         try:
             # Convert GeoDataFrame to in-memory GeoJSON
             geojson_bytes = BytesIO()
