@@ -5,7 +5,6 @@ from mapbox import Uploader
 
 class MapBoxUploader:
     def __init__(self, mapbox_config_path):
-
         self.mapbox_config = self.read_in_json(config_file=mapbox_config_path)
         self.map_box_token = self.mapbox_config['Map_Box']['Token']
         self.username = self.mapbox_config['Map_Box']['Username']
@@ -60,7 +59,7 @@ class MapBoxUploader:
         gdf['FillColour'] = gdf[f'{columns_map}'].map(colour_map)
         return gdf
     
-    def read_in_json(config_file) -> dict:
+    def read_in_json(self, config_file) -> dict:
         """
         Reads a local JSON configuration file and returns its content as a
         dictionary.
